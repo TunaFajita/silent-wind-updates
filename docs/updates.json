@@ -2,29 +2,29 @@
   "schema": 1,
   "platforms": {
     "Windows": {
-      "version": "0.4.1",
-      "notes": "Fixes: you can leave the Riverbank Camp after Chapter 2, the camp blends into Westvale, and no more freeze when walking between regions.",
+      "version": "0.4.2",
+      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
       "architectures": [
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.1/TheSilentWind.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind.zip"
     },
     "macOS": {
-      "version": "0.4.1",
-      "notes": "Fixes: you can leave the Riverbank Camp after Chapter 2, the camp blends into Westvale, and no more freeze when walking between regions.",
+      "version": "0.4.2",
+      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
       "architectures": [
         "arm64",
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.1/TheSilentWind-macOS.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind-macOS.zip"
     },
     "Android": {
-      "version": "0.4.1",
-      "notes": "Fixes: you can leave the Riverbank Camp after Chapter 2, the camp blends into Westvale, and no more freeze when walking between regions.",
+      "version": "0.4.2",
+      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
       "architectures": [
         "arm64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.1/TheSilentWind.apk"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind.apk"
     }
   }
 }
