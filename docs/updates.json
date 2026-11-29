@@ -1,30 +1,31 @@
 {
   "schema": 1,
+  "server": "woody-macro.tun.ply.gg:24867",
   "platforms": {
     "Windows": {
-      "version": "0.4.2",
-      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
+      "version": "0.4.3",
+      "notes": "Online: the game finds the test server by itself (leave the Server field empty), and the Server field accepts host:port. Groundwork for future expansions.",
       "architectures": [
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.3/TheSilentWind.zip"
     },
     "macOS": {
-      "version": "0.4.2",
-      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
+      "version": "0.4.3",
+      "notes": "Online: the game finds the test server by itself (leave the Server field empty), and the Server field accepts host:port. Groundwork for future expansions.",
       "architectures": [
         "arm64",
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind-macOS.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.3/TheSilentWind-macOS.zip"
     },
     "Android": {
-      "version": "0.4.2",
-      "notes": "Chapter 3: Into the City. Mobile: the update screen fits, Party/Pause/Bag are icons, the stick no longer covers your slots, and the menu's Close button no longer hides your coins.",
+      "version": "0.4.3",
+      "notes": "Online: the game finds the test server by itself (leave the Server field empty), and the Server field accepts host:port. Groundwork for future expansions.",
       "architectures": [
         "arm64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.2/TheSilentWind.apk"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.3/TheSilentWind.apk"
     }
   }
 }
