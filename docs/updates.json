@@ -3,29 +3,29 @@
   "server": "woody-macro.tun.ply.gg:24867",
   "platforms": {
     "Windows": {
-      "version": "0.4.5",
-      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
+      "version": "0.4.6",
+      "notes": "Chapters 4-9 rework: Guild upper floor and yard, inn rooms, Crafters' Square chase, East Road, Moonglow's north shore, Elderwood Ruins; ten new enemies; per-member gear; rune weapons awaken as you fight.",
       "architectures": [
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.6/TheSilentWind.zip"
     },
     "macOS": {
-      "version": "0.4.5",
-      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
+      "version": "0.4.6",
+      "notes": "Chapters 4-9 rework: Guild upper floor and yard, inn rooms, Crafters' Square chase, East Road, Moonglow's north shore, Elderwood Ruins; ten new enemies; per-member gear; rune weapons awaken as you fight.",
       "architectures": [
         "arm64",
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind-macOS.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.6/TheSilentWind-macOS.zip"
     },
     "Android": {
-      "version": "0.4.5",
-      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
+      "version": "0.4.6",
+      "notes": "Chapters 4-9 rework: Guild upper floor and yard, inn rooms, Crafters' Square chase, East Road, Moonglow's north shore, Elderwood Ruins; ten new enemies; per-member gear; rune weapons awaken as you fight.",
       "architectures": [
         "arm64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind.apk"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.6/TheSilentWind.apk"
     }
   }
 }
