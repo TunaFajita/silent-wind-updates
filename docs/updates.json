@@ -3,29 +3,29 @@
   "server": "woody-macro.tun.ply.gg:24867",
   "platforms": {
     "Windows": {
-      "version": "0.4.4",
-      "notes": "Pick Easy, Medium or Hard for a new story. Eight weapon arts learned by using your weapon. Each character has their own magic chart. Chapters 4 to 9 opening, the cathedral infirmary, the Moonglow ferry, fixes.",
+      "version": "0.4.5",
+      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
       "architectures": [
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.4/TheSilentWind.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind.zip"
     },
     "macOS": {
-      "version": "0.4.4",
-      "notes": "Pick Easy, Medium or Hard for a new story. Eight weapon arts learned by using your weapon. Each character has their own magic chart. Chapters 4 to 9 opening, the cathedral infirmary, the Moonglow ferry, fixes.",
+      "version": "0.4.5",
+      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
       "architectures": [
         "arm64",
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.4/TheSilentWind-macOS.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind-macOS.zip"
     },
     "Android": {
-      "version": "0.4.4",
-      "notes": "Pick Easy, Medium or Hard for a new story. Eight weapon arts learned by using your weapon. Each character has their own magic chart. Chapters 4 to 9 opening, the cathedral infirmary, the Moonglow ferry, fixes.",
+      "version": "0.4.5",
+      "notes": "Five weapon tiers with stat requirements, free training racks in the Colosseum, Merlin's runes for Tier II+ weapons, 1 s dodge cooldown, slower stamina, online camp and connection fixes.",
       "architectures": [
         "arm64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.4/TheSilentWind.apk"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.5/TheSilentWind.apk"
     }
   }
 }
