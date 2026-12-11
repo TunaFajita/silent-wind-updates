@@ -3,29 +3,29 @@
   "server": "woody-macro.tun.ply.gg:24867",
   "platforms": {
     "Windows": {
-      "version": "0.4.8",
-      "notes": "Textured health, mana, stamina and XP bars; Colosseum Depths Floors 1-5; altars as respawn anchors; Mordrath's hidden pit; new combat numbers.",
+      "version": "0.4.9",
+      "notes": "Chat button hidden on touch screens for now; textured bars + XP bar, Depths Floors 1-5, altar respawns, new combat numbers.",
       "architectures": [
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.8/TheSilentWind.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.9/TheSilentWind.zip"
     },
     "macOS": {
-      "version": "0.4.8",
-      "notes": "Textured health, mana, stamina and XP bars; Colosseum Depths Floors 1-5; altars as respawn anchors; Mordrath's hidden pit; new combat numbers.",
+      "version": "0.4.9",
+      "notes": "Chat button hidden on touch screens for now; textured bars + XP bar, Depths Floors 1-5, altar respawns, new combat numbers.",
       "architectures": [
         "arm64",
         "x86_64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.8/TheSilentWind-macOS.zip"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.9/TheSilentWind-macOS.zip"
     },
     "Android": {
-      "version": "0.4.8",
-      "notes": "Textured health, mana, stamina and XP bars; Colosseum Depths Floors 1-5; altars as respawn anchors; Mordrath's hidden pit; new combat numbers.",
+      "version": "0.4.9",
+      "notes": "Chat button hidden on touch screens for now; textured bars + XP bar, Depths Floors 1-5, altar respawns, new combat numbers.",
       "architectures": [
         "arm64"
       ],
-      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.8/TheSilentWind.apk"
+      "url": "https://github.com/TunaFajita/silent-wind-updates/releases/download/v0.4.9/TheSilentWind.apk"
     }
   }
 }
